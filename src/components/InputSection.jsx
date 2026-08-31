@@ -1,4 +1,3 @@
-npm run build
 import React, { useRef, useState } from 'react';
 import { Upload, Trash2, Plus, X } from 'lucide-react';
 import { parseExcel } from '../utils/excel';
